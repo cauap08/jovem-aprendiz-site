@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programa Jovem Aprendiz - Sua Empresa</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #004080;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #003366;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 80%;
+            margin: 30px auto;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        form label {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        form input, form select, form textarea {
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #004080;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        form button:hover {
+            background-color: #003366;
+        }
+        footer {
+            background-color: #004080;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Programa Jovem Aprendiz</h1>
+        <p>Invista no futuro com a nossa empresa</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre Nós</a>
+        <a href="#programa">Programa</a>
+        <a href="#vagas">Vagas</a>
+        <a href="#inscricao">Inscreva-se</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="container">
+        <div class="section" id="sobre">
+            <h2>Sobre Nós</h2>
+            <p>Somos uma empresa comprometida com o desenvolvimento de jovens para o mercado de trabalho, oferecendo oportunidades de aprendizado e crescimento profissional.</p>
+        </div>
+
+        <div class="section" id="programa">
+            <h2>Nosso Programa</h2>
+            <p>O programa Jovem Aprendiz é voltado para capacitar jovens entre 14 e 24 anos, proporcionando experiência prática e teórica.</p>
+        </div>
+
+        <div class="section" id="vagas">
+            <h2>Vagas Disponíveis</h2>
+            <p>Em breve você encontrará aqui nossas vagas abertas para o programa Jovem Aprendiz.</p>
+        </div>
+
+        <div class="section" id="inscricao">
+            <h2>Formulário de Inscrição</h2>
+            <form>
+                <label for="nome">Nome Completo:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="telefone">Telefone:</label>
+                <input type="tel" id="telefone" name="telefone" required>
+
+                <label for="idade">Idade:</label>
+                <input type="number" id="idade" name="idade" min="14" max="24" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Fale um pouco sobre você..."></textarea>
+
+                <button type="submit">Enviar Inscrição</button>
+            </form>
+        </div>
+
+        <div class="section" id="contato">
+            <h2>Contato</h2>
+            <p>Email: contato@suaempresa.com.br</p>
+            <p>Telefone: (00) 0000-0000</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Sua Empresa - Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
